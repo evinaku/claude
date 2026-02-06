@@ -1,0 +1,39 @@
+.query-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+  border-left: 1px solid #e5e7eb;
+}
+
+.query-panel-tabs {
+  display: flex;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 16px;
+}
+
+.query-tab {
+  padding: 12px 24px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #6b7280;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.query-tab:hover {
+  color: #374151;
+}
+
+.query-tab-active {
+  color: #1a1a2e;
+  border-bottom-color: #1a1a2e;
+}
+
+.query-panel-content {
+  flex: 1;
+  overflow-y: auto;
+}

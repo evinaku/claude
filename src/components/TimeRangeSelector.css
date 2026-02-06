@@ -1,0 +1,39 @@
+.time-range-selector {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.time-range-btn {
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #6b7280;
+  background: #fff;
+  border: none;
+  border-right: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.time-range-btn:last-child {
+  border-right: none;
+}
+
+.time-range-btn:hover {
+  background: #f3f4f6;
+}
+
+.time-range-btn-active {
+  color: #1a1a2e;
+  font-weight: 600;
+  background: #f3f4f6;
+}
+
+.time-range-calendar {
+  font-size: 14px;
+  padding: 4px 10px;
+}
